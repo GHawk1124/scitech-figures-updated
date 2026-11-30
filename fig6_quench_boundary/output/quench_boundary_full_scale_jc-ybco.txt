@@ -1,0 +1,8 @@
+# r_inner = 247.64 mm, r_outer = 328.59 mm, m(800 A) = 4200.0 A*m^2, J_c basis = ybco, step = 5 A, t_end = 5 s
+# T_init[K]  max_safe_I[A]  first_unsafe_I[A]
+      20.0            375                380
+      30.0            335                340
+      40.0            295                300
+      50.0            250                255
+      60.0            200                205
+      77.0            105                110

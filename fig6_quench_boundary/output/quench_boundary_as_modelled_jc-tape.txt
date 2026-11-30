@@ -1,0 +1,8 @@
+# r_inner = 20.00 mm, r_outer = 100.95 mm, m(800 A) = 211.2 A*m^2, J_c basis = tape, step = 50 A, t_end = 5 s
+# T_init[K]  max_safe_I[A]  first_unsafe_I[A]
+      20.0           2250               2300
+      30.0           2050               2100
+      40.0           1800               1850
+      50.0           1600               1650
+      60.0           1350               1400
+      77.0            800                850
